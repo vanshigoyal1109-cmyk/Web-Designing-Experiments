@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Timetable</title>
+
+    <style>
+        body {
+            font-family: Arial;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        table {
+            width: 90%;
+            margin: 20px auto;
+            border-collapse: collapse;
+        }
+
+        caption {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 10px;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: lightblue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>College Timetable</h1>
+
+    <table>
+
+        <caption>B.Tech CSE First Year Timetable</caption>
+
+        <tr>
+            <th>Day</th>
+            <th>9-10 AM</th>
+            <th>10-11 AM</th>
+            <th>11-12 PM</th>
+            <th>12-1 PM</th>
+            <th>1-2 PM</th>
+            <th>2-3 PM</th>
+        </tr>
+
+        <tr>
+            <th>Monday</th>
+            <td>Mathematics</td>
+            <td>Physics</td>
+            <td rowspan="2">Programming Lab</td>
+            <td rowspan="5">Lunch Break</td>
+            <td>English</td>
+            <td>Electrical</td>
+        </tr>
+
+        <tr>
+            <th>Tuesday</th>
+            <td>Physics</td>
+            <td>Mathematics</td>
+            <td>Programming</td>
+            <td>Sports</td>
+        </tr>
+
+        <tr>
+            <th>Wednesday</th>
+            <td>Electrical</td>
+            <td>English</td>
+            <td>Mathematics</td>
+            <td colspan="2">Workshop</td>
+        </tr>
+
+        <tr>
+            <th>Thursday</th>
+            <td>Programming</td>
+            <td>Physics</td>
+            <td>English</td>
+            <td>Mathematics</td>
+            <td>Library</td>
+        </tr>
+
+        <tr>
+            <th>Friday</th>
+            <td colspan="2">Computer Lab</td>
+            <td>Electrical</td>
+            <td>Physics</td>
+            <td>Sports</td>
+        </tr>
+
+    </table>
+
+    <h2 style="text-align:center;">Nested Table Example</h2>
+
+    <table>
+
+        <caption>Laboratory Schedule</caption>
+
+        <tr>
+            <th>Day</th>
+            <th>Laboratory Details</th>
+        </tr>
+
+        <tr>
+            <td>Monday</td>
+            <td>
+                <table>
+                    <tr>
+                        <th>Time</th>
+                        <th>Subject</th>
+                    </tr>
+
+                    <tr>
+                        <td>11-12 AM</td>
+                        <td>Programming Lab</td>
+                    </tr>
+
+                    <tr>
+                        <td>12-1 PM</td>
+                        <td>Programming Lab</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Friday</td>
+            <td>
+                <table>
+                    <tr>
+                        <th>Time</th>
+                        <th>Subject</th>
+                    </tr>
+
+                    <tr>
+                        <td>9-10 AM</td>
+                        <td>Computer Lab</td>
+                    </tr>
+
+                    <tr>
+                        <td>10-11 AM</td>
+                        <td>Computer Lab</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
